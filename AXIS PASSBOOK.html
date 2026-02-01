@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Axis Bank ID Card Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <div class="card" id="idCard">
+    <div class="header">
+      <img src="assets/axis.jpg">
+    </div>
+    <div class="body">
+      <div class="details">
+        <p><b>Customer Name</b> : <span id="cname"></span></p>
+        <p><b>Father Name</b> : <span id="fname"></span></p>
+        <p><b>Account No</b> : <span id="acc"></span></p>
+        <p><b>Customer ID</b> : <span id="cid"></span></p>
+        <p><b>IFSC Code</b> : <span id="ifsc"></span></p>
+        <p><b>Account Type</b> : SAVING</p>
+        <p><b>Aadhaar No</b> : <span id="aadhaar"></span></p>
+        <p><b>Address</b> : <span id="address"></span></p>
+        <p><b>Branch</b> : <span id="branch"></span></p>
+        <p><b>BC Name</b> : <span id="bcname"></span></p>
+        <p><b>BC ID</b> : <span id="bcid"></span></p>
+        <p><b>BC Location</b> : <span id="bclocation"></span></p>
+      </div>
+      <div class="photo" id="photoBox"></div>
+    </div>
+    <div class="footer"></div>
+  </div>
+
+  <div class="form">
+    <input id="icname" placeholder="Customer Name">
+    <input id="ifname" placeholder="Father Name">
+    <input id="iacc" placeholder="Account No">
+    <input id="icid" placeholder="Customer ID">
+    <input id="iifsc" placeholder="IFSC Code">
+    <input id="iaadhaar" placeholder="Aadhaar No">
+    <input id="iaddress" placeholder="Address">
+    <input id="ibranch" placeholder="Branch">
+    <input id="ibcname" placeholder="BC Name">
+    <input id="ibcid" placeholder="BC ID">
+    <input id="ibclocation" placeholder="BC Location">
+    <input type="file" id="photo">
+    <button onclick="generate()">Generate</button>
+    <button onclick="window.print()">Print</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

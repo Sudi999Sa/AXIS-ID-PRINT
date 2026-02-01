@@ -1,0 +1,84 @@
+body{font-family:Arial;background:#e5e7eb}
+.app{display:flex;gap:20px;padding:20px}
+.card{width:650px;border:2px solid #800040}
+.header{background:#800040;padding:8px}
+.header img{height:40px}
+.body{display:flex;padding:10px}
+.details{font-size:13px;line-height:1.5}
+.photo{width:120px;height:150px;border:2px solid #000;margin-left:10px}
+.footer{height:20px;background:#800040}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:400px}
+.form input{padding:6px}
+button{grid-column:span 2;padding:8px;background:#800040;color:#fff;border:none;cursor:pointer}
+@media print {
+
+  body {
+    background: white;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  .card, .card * {
+    visibility: visible;
+  }
+
+  .card {
+    position: absolute;
+    left: 10mm;
+    top: 10mm;
+
+    width: 86mm;          /* ID card width */
+    height: auto;
+
+    border: 2px solid #800040;
+    box-shadow: none;
+    padding: 0;
+    background: #fff;
+  }
+
+  .header {
+    background: #800040 !important;
+    color: white !important;
+    padding: 6px 8px;
+  }
+
+  .header img {
+    height: 32px;
+  }
+
+  .body {
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .details {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #000;
+  }
+
+  .details p {
+    margin: 2px 0;
+  }
+
+  .details b {
+    font-weight: 600;
+  }
+
+  .photo {
+    width: 26mm;
+    height: 32mm;
+    border: 1.5px solid #000;
+    margin-left: 6px;
+  }
+
+  .footer {
+    height: 8px;
+    background: #800040 !important;
+  }
+
+}
+
